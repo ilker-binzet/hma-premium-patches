@@ -16,9 +16,11 @@ Both are enabled by default.
 ## Patch list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/ilker-binzet/hma-premium-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-<!-- This section is generated on release. -->
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Hide My Android**](PATCHES.md#hide-my-android-comwowsoftwarehidemyandroid) | 2 | `1.8.7`, `1.9.0` | [`com.wowsoftware.hidemyandroid`](https://play.google.com/store/apps/details?id=com.wowsoftware.hidemyandroid) |
 <!-- PATCHES_END -->
 
 ## How to add
