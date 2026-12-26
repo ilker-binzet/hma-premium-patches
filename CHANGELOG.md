@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/ilker-binzet/hma-premium-patches/compare/v1.0.0...v1.0.1) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* sign releases with the project signing key ([4fd3b73](https://github.com/ilker-binzet/hma-premium-patches/commit/4fd3b73a4a6980615d852380ecd31b43b5a4dbb2))
+
 ## 1.0.0 (2026-12-26)
 
 ### ✨ New Features
